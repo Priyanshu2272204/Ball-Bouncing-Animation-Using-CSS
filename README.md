@@ -1,8 +1,16 @@
+
 # 🏀 Ball Bouncing Animation Using CSS
 
-\<p align="center">   A simple yet eye-catching bouncing ball animation created using pure CSS.   \<br />   A small project demonstrating the power of CSS animations and creativity. \</p>
+<p align="center">
+  A simple yet eye-catching bouncing ball animation created using pure CSS.
+  <br />
+  A small project demonstrating the power of CSS animations and creativity.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
 ---
 
@@ -16,7 +24,11 @@ No JavaScript is required!
 
 ## 🎬 Project Preview
 
-\<p align="center">   \<a href="./Project%20Video.mp4">     \<img src="[https://img.shields.io/badge/▶\_Watch_Project_Demo-Click_Here-blue?style=for-the-badge](https://img.shields.io/badge/▶_Watch_Project_Demo-Click_Here-blue?style=for-the-badge)" alt="Watch Project Demo" />   \</a> \</p>
+<p align="center">
+  <a href="./Project%20Video.mp4">
+    <img src="https://img.shields.io/badge/▶_Watch_Project_Demo-Click_Here-blue?style=for-the-badge" alt="Watch Project Demo" />
+  </a>
+</p>
 
 ## ✨ Features
 
@@ -29,10 +41,10 @@ No JavaScript is required!
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose                 |
-| :--------- | :---------------------- |
-| HTML5      | Structuring the webpage |
-| CSS3       | Styling and animation   |
+| Technology | Purpose |
+| :--- | :--- |
+| HTML5 | Structuring the webpage |
+| CSS3 | Styling and animation |
 
 ## 📂 Project Structure
 
@@ -75,7 +87,7 @@ Through this project, I explored:
 - Creating animations using CSS.
 - Understanding CSS animation properties.
 - Using CSS to create simple visual effects.
-- Combining HTML and CSS to build interactive-looking web experiences.
+- Combining HTML and CSS to build visual web experiences.
 
 ## 🎯 Project Purpose
 
@@ -95,8 +107,8 @@ If you have an idea to improve this project, feel free to fork the repository an
 
 ---
 
-\<p align="center">
-&#x20; ⭐ If you like this project, consider giving it a star!
-&#x20; \<br />\<br />
-&#x20; \<b>Made with ❤️ using HTML & CSS\</b>
-\</p>
+<p align="center">
+  ⭐ If you like this project, consider giving it a star!
+  <br /><br />
+  <b>Made with ❤️ using HTML & CSS</b>
+</p>
